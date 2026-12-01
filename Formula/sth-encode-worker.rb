@@ -1,16 +1,16 @@
 class SthEncodeWorker < Formula
   desc "Worker for sth-encode: encodes and checks homelab media, with a tray switch"
   homepage "https://gitea.sthloc.vip/sth/sth-encode"
-  url "https://gitea.sthloc.vip/api/packages/sth/generic/sth-encode-worker/0.2.1/sth-encode-worker"
-  version "0.2.1"
-  sha256 "8fd2a072d5a79a7bd3a8306ac518f764f6576a059b1cd6716746f107f7e1a09b"
+  url "https://gitea.sthloc.vip/api/packages/sth/generic/sth-encode-worker/0.2.2/sth-encode-worker"
+  version "0.2.2"
+  sha256 "b168c5c063862b7f966d96f83349ff2c99c3c963542def664655368061656405"
   license "MIT"
 
   depends_on :linux
 
   resource "tray" do
-    url "https://gitea.sthloc.vip/api/packages/sth/generic/sth-encode-worker/0.2.1/sth-encode-worker-tray"
-    sha256 "8d0adf01bb5669d3db5d38027d5ffe3bbd33070ac4eb132f4c1e186fc63e5c7a"
+    url "https://gitea.sthloc.vip/api/packages/sth/generic/sth-encode-worker/0.2.2/sth-encode-worker-tray"
+    sha256 "7f3fed295e4c85c4ed6a8256b65e196b163140becc8e548d352691429b55bc60"
   end
 
   def install
