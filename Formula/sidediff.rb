@@ -1,8 +1,8 @@
 class Sidediff < Formula
   desc "GitHub-style diff review in the browser, with a live notes column for humans and agents"
   homepage "https://github.com/SeeThruHead/sidediff"
-  url "https://registry.npmjs.org/sidediff/-/sidediff-0.8.0.tgz"
-  sha256 "42a7410c5fa236238afd60b4fd0b9c90ae20c609a809827a292f6ecd65454272"
+  url "https://github.com/SeeThruHead/sidediff/releases/download/v0.9.2/sidediff-0.9.2.tgz"
+  sha256 "80b3ac1047ed889a9f1617605e414c2fe953ca7e1632dbaa8bcbc70e6f605e4f"
   license "MIT"
 
   depends_on "node"
