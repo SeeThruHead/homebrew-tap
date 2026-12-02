@@ -1,8 +1,9 @@
 class Sidediff < Formula
   desc "GitHub-style diff review in the browser, with a live notes column for humans and agents"
   homepage "https://github.com/SeeThruHead/sidediff"
-  url "https://github.com/SeeThruHead/sidediff/releases/download/v0.9.3/sidediff-0.9.3.tgz"
-  sha256 "b1b9da9470ec1b6e551487564f1cf60800dc1f71f69cac4d30bbdab428502fb1"
+  url "https://github.com/SeeThruHead/sidediff/releases/download/v0.10.0-beta.0/sidediff-0.10.0-beta.0.tgz"
+  version "0.10.0-beta.0"
+  sha256 "9ac9a156ac6b4eef7891cc94d98fee4750c3d072d1bfddf11b3df3d83a505b43"
   license "MIT"
 
   depends_on "node"
@@ -14,5 +15,6 @@ class Sidediff < Formula
 
   test do
     assert_match "sidediff", shell_output("#{bin}/sidediff --help 2>&1")
+    assert_match "review feed", shell_output("#{bin}/sidediff feed --help 2>&1")
   end
 end
