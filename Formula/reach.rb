@@ -1,8 +1,8 @@
 class Reach < Formula
   desc "Find and message coding agents by a stable address: machine/space/name"
   homepage "https://github.com/SeeThruHead/reach"
-  url "https://github.com/SeeThruHead/reach/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "c8d18d82d79c2e1468460599ce1c4e088a9b1da61d5705229118a16af564001d"
+  url "https://github.com/SeeThruHead/reach/archive/refs/tags/v0.2.1.tar.gz"
+  sha256 "b54404e2ea7767494c899ed7ec19e4fdec855e05dcb22de684ef165d240b5139"
   license "MIT"
 
   on_macos do
