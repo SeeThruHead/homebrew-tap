@@ -1,6 +1,6 @@
 cask "sth-dictate" do
-  version "0.8.0"
-  sha256 "107925d076d8bf773c0e7db48be6540e3dfadba441ba47a092bff5aa0b78ed5e"
+  version "0.9.0"
+  sha256 "543848b1314caecb72d22435505b7bf0fb29243de81324def62b4a9ff7ab5cc8"
 
   url "https://github.com/SeeThruHead/sth-dictate/releases/download/v#{version}/SthDictate-#{version}.zip"
   name "SthDictate"
@@ -11,6 +11,7 @@ cask "sth-dictate" do
   depends_on macos: :sonoma
 
   app "SthDictate.app"
+  binary "#{appdir}/SthDictate.app/Contents/MacOS/SthDictate", target: "sth-dictate"
 
   postflight_steps do
     run "/usr/bin/xattr",
