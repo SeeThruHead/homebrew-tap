@@ -1,9 +1,9 @@
 class SthDictate < Formula
   desc "Dictation against your own Whisper server, for Linux"
   homepage "https://github.com/SeeThruHead/sth-dictate"
-  url "https://github.com/SeeThruHead/sth-dictate/archive/refs/tags/linux-v0.5.0.tar.gz"
-  version "0.5.0"
-  sha256 "b5d2f8864317a0ca4b839392af50adc044589f40683b0a806afc2646b0413cdc"
+  url "https://github.com/SeeThruHead/sth-dictate/archive/refs/tags/linux-v0.5.1.tar.gz"
+  version "0.5.1"
+  sha256 "c3ced1a3458665e920546851e2cc0201866fc951edf497323d79151fe0e59462"
   license "MIT"
 
   depends_on "rust" => :build
