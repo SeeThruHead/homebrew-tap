@@ -1,28 +1,28 @@
 class SthHerdrConnector < Formula
   desc "Connects this machine's agents (Herdr TUI, Herdr app, Claude Code, Codex, Pi) to a hub, outbound only"
   homepage "https://github.com/SeeThruHead/sth-herdr-connector"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/SeeThruHead/sth-herdr-connector/releases/download/v0.3.0/sth-herdr-connector-darwin-arm64"
-      sha256 "d84c5182a1dac672e2d25ed8fa98f140678bed691b0cefb3da43fc898b1227a5"
+      url "https://github.com/SeeThruHead/sth-herdr-connector/releases/download/v0.4.0/sth-herdr-connector-darwin-arm64"
+      sha256 "9e200be8871205ab61ec4288e6e3ca5dde511cec62df3421b406bb61bd9a82ec"
     end
     on_intel do
-      url "https://github.com/SeeThruHead/sth-herdr-connector/releases/download/v0.3.0/sth-herdr-connector-darwin-x64"
-      sha256 "58b122169d094df2e6ed0d2f84ada61ebbc3e13282a2a85800420c7899f38cf2"
+      url "https://github.com/SeeThruHead/sth-herdr-connector/releases/download/v0.4.0/sth-herdr-connector-darwin-x64"
+      sha256 "ce3c5b62d730750e8fabdadd3a4af1b9a54c232d491abf11b655f264bf1487fc"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/SeeThruHead/sth-herdr-connector/releases/download/v0.3.0/sth-herdr-connector-linux-arm64"
-      sha256 "c6a7830c9dead9f8e895f60212ae39d8fdf230ce94cffb32aa656cdea2bc4f27"
+      url "https://github.com/SeeThruHead/sth-herdr-connector/releases/download/v0.4.0/sth-herdr-connector-linux-arm64"
+      sha256 "97fe5bf314c999fdc32ff415a9368b7d86ad12fa51198536ac2ce6e45ced1382"
     end
     on_intel do
-      url "https://github.com/SeeThruHead/sth-herdr-connector/releases/download/v0.3.0/sth-herdr-connector-linux-x64"
-      sha256 "9ef8f5c23f374066919d3243d58cf6342cf915f96804d7bb94d01e3097ee82fe"
+      url "https://github.com/SeeThruHead/sth-herdr-connector/releases/download/v0.4.0/sth-herdr-connector-linux-x64"
+      sha256 "0061acc5a5ffcb990ce1d517637fdc6530856900b890a9af9ceacb4b0398effd"
     end
   end
 
