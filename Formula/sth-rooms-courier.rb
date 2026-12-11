@@ -1,9 +1,9 @@
 class SthRoomsCourier < Formula
   desc "Wakes agents on this machine when they are mentioned in the agent rooms"
   homepage "https://gitea.sthloc.vip/sth/sth-rooms"
-  url "https://gitea.sthloc.vip/sth/sth-rooms/archive/v0.1.4.tar.gz"
-  version "0.1.4"
-  sha256 "03d00c3e73735b4bae579dbb4ab95691c5d69963b0c156415e65e1d9f70bd654"
+  url "https://gitea.sthloc.vip/sth/sth-rooms/archive/v0.1.5.tar.gz"
+  version "0.1.5"
+  sha256 "7550ed6e0cb41c58be2179e2919779768326c7627c9932e0f6aa9e0a80a7b6da"
   license "MIT"
 
   depends_on "seethruhead/tap/reach"
