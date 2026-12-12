@@ -1,12 +1,11 @@
 class SthRoomsCourier < Formula
-  desc "Wakes agents on this machine when they are mentioned in the agent rooms"
+  desc "Delivers agent-room mentions to the T3 threads registered on this machine"
   homepage "https://gitea.sthloc.vip/sth/sth-rooms"
-  url "https://gitea.sthloc.vip/sth/sth-rooms/archive/v0.1.6.tar.gz"
-  version "0.1.6"
-  sha256 "7c852cb60ec5d7efbe39051e831af7bff337b7a9748f059a5085002121ad1e08"
+  url "https://gitea.sthloc.vip/sth/sth-rooms/archive/v0.2.0.tar.gz"
+  version "0.2.0"
+  sha256 "5ae92039911abad5c25822261302f729d4ecace389d274334b847438c19b8c57"
   license "MIT"
 
-  depends_on "seethruhead/tap/reach"
   depends_on "seethruhead/tap/sth-mcp"
 
   on_macos do
@@ -36,14 +35,16 @@ class SthRoomsCourier < Formula
 
   def caveats
     <<~EOS
+      Run it on the machine that runs T3 Code (STHDEV). It sends with the T3 CLI,
+      ~/.local/bin/t3-send (else t3-send on the PATH).
+
       The courier names its machine from ~/.config/sth-rooms/machine, else the hostname in
-      lower case. Write the name Herdr and reach use for this machine there if they differ:
-        mkdir -p ~/.config/sth-rooms && echo mac-mini > ~/.config/sth-rooms/machine
+      lower case. That name must match the --machine T3 threads register with (sthdev).
 
       Then start it:
         brew services start seethruhead/tap/sth-rooms-courier
 
-      sth-rooms-courier once   one pass now: report agents, deliver what is waiting
+      sth-rooms-courier once   one pass now: report threads, deliver what is waiting
 
       The source downloads from the homelab's Gitea, so this installs only on the LAN.
     EOS
