@@ -1,7 +1,7 @@
 class ReviewDesk < Formula
   desc "Agents do the first review rounds; you get a queue of what needs a person"
   homepage "https://github.com/SeeThruHead/review-desk"
-  version "0.6.7"
+  version "0.6.8"
   license "MIT"
 
   depends_on "gh"
@@ -10,8 +10,8 @@ class ReviewDesk < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/SeeThruHead/review-desk/releases/download/v0.6.7/review-desk-0.6.7-macos-arm64.zip"
-      sha256 "f80918104d0b3d6d44f3593ed1b1f9cda9166f74c4117f188e42d83f4f46e95e"
+      url "https://github.com/SeeThruHead/review-desk/releases/download/v0.6.8/review-desk-0.6.8-macos-arm64.zip"
+      sha256 "b34cefc326c0737d5a7943673daeb90c2475574a01723d9091e9d023e4cbc035"
     end
   end
 
@@ -19,8 +19,8 @@ class ReviewDesk < Formula
     depends_on arch: :x86_64
 
     on_intel do
-      url "https://github.com/SeeThruHead/review-desk/releases/download/v0.6.7/review-desk-0.6.7-linux-x64.zip"
-      sha256 "510c9157a6ca19983edbd3648ac5b642bc78989971600100c84e4a73bb54ba82"
+      url "https://github.com/SeeThruHead/review-desk/releases/download/v0.6.8/review-desk-0.6.8-linux-x64.zip"
+      sha256 "5665e53fcb41ace8ebcb49194450cadb8372dc920fe256ce6bc093c59e780915"
     end
   end
 
@@ -62,7 +62,8 @@ class ReviewDesk < Formula
       The page is at http://127.0.0.1:4790. GitHub is read through gh, so log it in:
         gh auth status
 
-      Agents are reached in the Herdr TUI, the Herdr app, tmux, cmux, Orca,
+      Agents are reached in T3 Code (the projects listed under t3Projects),
+      the Herdr TUI, the Herdr app, tmux, cmux, Orca,
       Rex or Claude Code, whichever are on the PATH above.
       `review-desk agents` lists what the desk can reach. Other hosts are
       plugins: an executable in ~/.review-desk/plugins (see docs/host-plugins.md).
