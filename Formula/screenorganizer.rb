@@ -1,8 +1,8 @@
 class Screenorganizer < Formula
   desc "Menu bar app that auto-compresses screenshots and screen recordings"
   homepage "https://github.com/SeeThruHead/screen-organizer"
-  url "https://github.com/SeeThruHead/screen-organizer/archive/refs/tags/v1.0.11.tar.gz"
-  sha256 "5073d751d9c987872b2932061f88f6d208d4f3b429ccc45240bedeaf872fc6df"
+  url "https://github.com/SeeThruHead/screen-organizer/archive/refs/tags/v1.0.12.tar.gz"
+  sha256 "db2faec5e08353ed70b84619a62461628e414c38863510211252947828766ce6"
   license "MIT"
 
   depends_on :macos
@@ -13,19 +13,10 @@ class Screenorganizer < Formula
     quiet_system "pkill", "-f", "ScreenOrganizer"
     mkdir_p "build"
     system "swiftc", "-o", "build/ScreenOrganizer",
-           "ScreenOrganizer/main.swift",
-           "ScreenOrganizer/AppDelegate.swift",
-           "ScreenOrganizer/StatusBarController.swift",
-           "ScreenOrganizer/FileWatcher.swift",
-           "ScreenOrganizer/FileProcessor.swift",
-           "ScreenOrganizer/DateOrganizer.swift",
-           "ScreenOrganizer/Config.swift",
-           "ScreenOrganizer/SupportedFormats.swift",
-           "ScreenOrganizer/Clipboard.swift",
-           "ScreenOrganizer/ScreenshotThumbnail.swift",
-           "ScreenOrganizer/StateBroadcast.swift",
+           *Dir["ScreenOrganizer/*.swift"].sort,
            "-framework", "Cocoa",
            "-framework", "CoreServices",
+           "-Xlinker", "-weak_framework", "-Xlinker", "FoundationModels",
            "-O"
 
     app_dir = prefix/"Screen Organizer.app/Contents"
