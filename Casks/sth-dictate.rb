@@ -1,6 +1,6 @@
 cask "sth-dictate" do
-  version "0.9.0"
-  sha256 "543848b1314caecb72d22435505b7bf0fb29243de81324def62b4a9ff7ab5cc8"
+  version "0.10.0"
+  sha256 "b051e26f33af240613e1a0f386f9af0237dae523a93f6e52342947f47a5c4ab7"
 
   url "https://github.com/SeeThruHead/sth-dictate/releases/download/v#{version}/SthDictate-#{version}.zip"
   name "SthDictate"
