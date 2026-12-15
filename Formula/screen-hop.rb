@@ -1,9 +1,9 @@
 class ScreenHop < Formula
   desc "Show one machine's screen on another, steer between them and wake each other up"
   homepage "https://gitea.sthloc.vip/sth/screen-hop"
-  url "https://gitea.sthloc.vip/sth/screen-hop/archive/v0.1.5.tar.gz"
-  version "0.1.5"
-  sha256 "455cd58af45c2294716861ff82f7505d3b2d18660f0fc3bb2832d7389b1664f6"
+  url "https://gitea.sthloc.vip/sth/screen-hop/archive/v0.1.6.tar.gz"
+  version "0.1.6"
+  sha256 "457eb0bc91aa12ae704d9555d90487370f0b56fd500b24934f5a33cd4e2d9c4a"
   license "MIT"
 
   depends_on "rust" => :build
