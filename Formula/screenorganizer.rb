@@ -1,8 +1,8 @@
 class Screenorganizer < Formula
   desc "Menu bar app that auto-compresses screenshots and screen recordings"
   homepage "https://github.com/SeeThruHead/screen-organizer"
-  url "https://github.com/SeeThruHead/screen-organizer/archive/refs/tags/v1.0.12.tar.gz"
-  sha256 "db2faec5e08353ed70b84619a62461628e414c38863510211252947828766ce6"
+  url "https://github.com/SeeThruHead/screen-organizer/archive/refs/tags/v1.0.13.tar.gz"
+  sha256 "9541d784e1391cf002f4e8a30ad4c08b7d3cf3aa113db342d4a28391ae700c23"
   license "MIT"
 
   depends_on :macos
