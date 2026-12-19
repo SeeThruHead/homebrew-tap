@@ -1,9 +1,9 @@
 class SthBao < Formula
   desc "Secrets, database logins and SSH certificates from the homelab's OpenBao"
   homepage "https://gitea.sthloc.vip/sth/sth-bao"
-  url "https://gitea.sthloc.vip/sth/sth-bao/archive/v0.2.0.tar.gz"
-  version "0.2.0"
-  sha256 "b9a23f7d6c570fabd8d476cdbf30bbd56c01d1aae4aa2689be6cf972ec5e0340"
+  url "https://gitea.sthloc.vip/sth/sth-bao/archive/v0.3.0.tar.gz"
+  version "0.3.0"
+  sha256 "80f8f70d503e866856738cb7e6b726a5872a4e38c6761f4e386736ae59fa20f7"
   license "MIT"
 
   depends_on "rust" => :build
