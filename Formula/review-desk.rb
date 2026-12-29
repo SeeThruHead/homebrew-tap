@@ -1,7 +1,7 @@
 class ReviewDesk < Formula
   desc "Agents do the first review rounds; you get a queue of what needs a person"
   homepage "https://github.com/SeeThruHead/review-desk"
-  version "0.7.1"
+  version "0.7.4"
   license "MIT"
 
   depends_on "gh"
@@ -10,8 +10,8 @@ class ReviewDesk < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/SeeThruHead/review-desk/releases/download/v0.7.1/review-desk-0.7.1-macos-arm64.zip"
-      sha256 "7775d5c0f7185145d255dab723ae73adbaf24351ae33d0c18c7384b6be4f3b0d"
+      url "https://github.com/SeeThruHead/review-desk/releases/download/v0.7.4/review-desk-0.7.4-macos-arm64.zip"
+      sha256 "e735c7a38bfd28d693affcb733f5bf4d505ac2b59cbe91b578c91242b27527a2"
     end
   end
 
@@ -19,8 +19,8 @@ class ReviewDesk < Formula
     depends_on arch: :x86_64
 
     on_intel do
-      url "https://github.com/SeeThruHead/review-desk/releases/download/v0.7.1/review-desk-0.7.1-linux-x64.zip"
-      sha256 "97cf7af9ba32d75dc5f68a87a1ed5eb1b81f8f66e8eba7499b873dfafb8e06ba"
+      url "https://github.com/SeeThruHead/review-desk/releases/download/v0.7.4/review-desk-0.7.4-linux-x64.zip"
+      sha256 "253cf7472a92fec0b51232aa7a4ede1b08847bbde438cd53c76bff943ed9d53b"
     end
   end
 
